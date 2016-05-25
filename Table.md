@@ -69,5 +69,5 @@ CREATE TABLE `whitelist` (
   `created_at` datetime DEFAULT NULL COMMENT 'create time',
   `updated_at` datetime DEFAULT NULL COMMENT 'update time',
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities';
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='whitelist';
 ```
