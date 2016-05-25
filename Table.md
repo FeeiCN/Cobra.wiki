@@ -57,3 +57,17 @@ CREATE TABLE `vuls` (
 
 # INSERT INTO `vuls` (`id`, `name`, `description`, `repair`) VALUES (1, 'SQL Injection', 'SQL Injection', '2016-05-25 17:35:50', '2016-05-25 17:35:50');
 ```
+
+Whitelist
+```
+CREATE TABLE `whitelist` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'whitelist id',
+  `project_id` int(11) DEFAULT NULL COMMENT 'project id',
+  `rule_id` int(11) DEFAULT NULL COMMENT 'rule id',
+  `file` varchar(512) DEFAULT NULL COMMENT 'file path',
+  `reason` varchar(512) DEFAULT NULL COMMENT 'whitelist reason',
+  `created_at` datetime DEFAULT NULL COMMENT 'create time',
+  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities';
+```
