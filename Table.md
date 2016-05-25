@@ -10,6 +10,9 @@ CREATE TABLE `rules` (
   `updated_at` datetime DEFAULT NULL COMMENT 'update time',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities scan rules';
+
+# INSERT INTO `rules` (`id`, `vul_id`, `language`, `regex`, `description`, `repair`) VALUES (1, 1, 'PHP', "\\\"\\ *(S|s)(E|e)(L|l)(E|e)(C|c)(T|t)[^\"]*\"\\ *\\.\\ *\\w[^.]*\\.\\ *\\\"", 'SQL Injection', '2016-05-25 17:35:50', '2016-05-25 17:35:50');
+
 ```
 
 Results
@@ -51,4 +54,6 @@ CREATE TABLE `vuls` (
   `updated_at` datetime DEFAULT NULL COMMENT 'update time',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities';
+
+# INSERT INTO `vuls` (`id`, `name`, `description`, `repair`) VALUES (1, 'SQL Injection', 'SQL Injection', '2016-05-25 17:35:50', '2016-05-25 17:35:50');
 ```
