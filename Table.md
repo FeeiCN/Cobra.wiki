@@ -12,7 +12,6 @@ CREATE TABLE `rules` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities scan rules';
 
 # INSERT INTO `rules` (`id`, `vul_id`, `language`, `regex`, `description`, `repair`) VALUES (1, 1, 'PHP', "\\\"\\ *(S|s)(E|e)(L|l)(E|e)(C|c)(T|t)[^\"]*\"\\ *\\.\\ *\\w[^.]*\\.\\ *\\\"", 'SQL Injection', '2016-05-25 17:35:50', '2016-05-25 17:35:50');
-
 ```
 
 Results
