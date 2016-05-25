@@ -70,3 +70,20 @@ CREATE TABLE `whitelist` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='whitelist';
 ```
+
+Projects
+```
+CREATE TABLE `projects` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'project id',
+  `name` varchar(128) DEFAULT NULL COMMENT 'project name',
+  `repo_type` tinyint(2) NOT NULL COMMENT 'repository type: 1git/2svn'
+  `repository` varchar(256) DEFAULT NULL COMMENT 'repository url',
+  `branch` varchar(128) DEFAULT NULL COMMENT 'branch',
+  `username` varchat(128) DEFAULT NULL COMMENT 'username',
+  `password` varchar(128) DEFAULT NULL COMMENT 'password',
+  `scan_at` datetime DEFAULT NULL COMMENT 'last scan time',
+  `created_at` datetime DEFAULT NULL COMMENT 'create time',
+  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='projects';
+```
