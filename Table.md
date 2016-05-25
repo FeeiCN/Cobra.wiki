@@ -1,0 +1,42 @@
+Rules
+```
+CREATE TABLE `rules` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'rule id',
+  `types` tinyint(4) DEFAULT NULL COMMENT 'val types',
+  `language` tinyint(4) DEFAULT NULL COMMENT 'dev language',
+  `regex` varchar(512) DEFAULT NULL COMMENT 'regex pattern',
+  `description` varchar(256) DEFAULT NULL COMMENT 'rule description',
+  `created_at` datetime DEFAULT NULL COMMENT 'create time',
+  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities scan rules';
+```
+
+Results
+```
+CREATE TABLE `results` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'result id',
+  `scan_id` int(11) DEFAULT NULL COMMENT 'scan id',
+  `rule_id` int(11) DEFAULT NULL COMMENT 'rule id',
+  `file` varchar(512) DEFAULT NULL COMMENT 'file path',
+  `line` int(11) DEFAULT NULL COMMENT 'line number',
+  `code` varchar(512) DEFAULT NULL COMMENT 'code',
+  `created_at` datetime DEFAULT NULL COMMENT 'create time',
+  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities scan results';
+```
+
+Scans
+```
+CREATE TABLE `scans` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'scan id',
+  `project_id` int(11) DEFAULT NULL COMMENT 'project id',
+  `files` int(11) DEFAULT NULL COMMENT 'scan files',
+  `statistic` varchar(512) DEFAULT NULL COMMENT 'statistic',
+  `remark` varchar(128) DEFAULT NULL COMMENT 'remark',
+  `created_at` datetime DEFAULT NULL COMMENT 'create time',
+  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='scans';
+```
