@@ -60,3 +60,6 @@ todo
 
 ## TODO
 ASP.Net / ASP / C / C++ / Objective C / Python / Ruby / Visual Basic
+
+## Reference
+OSSEC - https://github.com/wazuh/ossec-rules/blob/master/rootcheck/system_audit_rcl.txt
