@@ -1,33 +1,33 @@
 ## PHP
 Rule Name | Regex | Source | Description
 ---|---|---|---
-SQL Injection|``````| |
+SQL Injection| | |
  |```mysql_query\\s?\\(|mysqli_query\\s?\\(|pg_execute\\s?\\(|pg_insert\\s?\\(|pg_query\\s?\\(|pg_select\\s?\\(|pg_update\\s?\\(|sqlite_query\\s?\\(|msql_query\\s?\\(|mssql_query\\s?\\(|odbc_exec\\s?\\(|fbsql_query\\s?\\(|sybase_query\\s?\\(|ibase_query\\s?\\(|dbx_query\\s?\\(|ingres_query\\s?\\(|ifx_query\\s?\\(|oci_parse\\s?\\(|sqlsrv_query\\s?\\(|maxdb_query\\s?\\(|db2_exec\\s?\\(```| | 
  |```\\\"\\ *(S|s)(E|e)(L|l)(E|e)(C|c)(T|t)[^\"]*\"\\ *\\.\\ *\\w[^.]*\\.\\ *\\\"```| | 
 Dangerous Function| | |
- |```dl\\s?\\(```| |Load PHP Extension
- |```register_tick_function\\s?\\(```| |Code Execution
- |```register_shutdown_function\\s?\\(```| |Code Execution
- |```create_function\\s?\\(```| |Code Execution
- |```preg_replace\\s?\\(```| |Code Execution
- |```assert\\s?\\(```| |Code Execution
- |```eval\\s?\\(```| |Code Execution
- |```^.*\\`.*\\`.*$```| |Extension Execute
- |```expect_popen\\s?\\(```| |Command Execution
- |```pcntl_exec\\s?\\(```| |Command Execution
- |```proc_open\\s?\\(```| |Command Execution
- |```passthru\\s?\\(```| |Command Execution
- |```popen\\s?\\(```| |Command Execution
- |```(?<!curl_)exec\\s?\\(```| |Command Execution
- |```system\\s?\\(```| |Command Execution
- |```shell_exec\\s?\\(```| |Command Execution
+ |```dl\\s?\\(```| |动态载入扩展
+ |```register_tick_function\\s?\\(```| |代码执行
+ |```register_shutdown_function\\s?\\(```| |代码执行
+ |```create_function\\s?\\(```| |代码执行
+ |```preg_replace\\s?\\(```| |代码执行
+ |```assert\\s?\\(```| |代码执行
+ |```eval\\s?\\(```| |代码执行
+ |```^.*\\`.*\\`.*$```| | 
+ |```expect_popen\\s?\\(```| |命令执行
+ |```pcntl_exec\\s?\\(```| |命令执行
+ |```proc_open\\s?\\(```| |命令执行
+ |```passthru\\s?\\(```| |命令执行
+ |```popen\\s?\\(```| |命令执行
+ |```(?<!curl_)exec\\s?\\(```| |命令执行
+ |```system\\s?\\(```| |命令执行
+ |```shell_exec\\s?\\(```| |命令执行
 Deprecated Function| | 
- |```\\$HTTP_(SERVER|GET|POST|SESSION|ENV|COOKIE)_VARS|\\$HTTP_POST_FILES```| | 官方弃用函数
+ |```\\$HTTP_(SERVER|GET|POST|SESSION|ENV|COOKIE)_VARS|\\$HTTP_POST_FILES```| | 弃用函数
  |```mcrypt_generic_end\\s?\\(```| |弃用不安全的加密函数，使用mcrypt_generic_deinit替换
  |```mcrypt_cbc\\s?\\(|mcrypt_cfb\\s?\\(|mcrypt_ecb\\s?\\(|mcrypt_ofb\\s?\\(|mcrypt_encrypt\\s?\\(```| |弃用不安全的加密函数, 使用mcrypt_generic替换。
 Weak Function| | |
- |```uniqid\\s?\\(```| | 
- |```mt_rand\\s?\\(|srand\\s?\\(```| | 
+ |```uniqid\\s?\\(```| | uniqid() 是以微妙计算出的唯一ID，但由于时间戳是可以遍历的，所以建议不要用它作为随机数种子。
+ |```mt_rand\\s?\\(|srand\\s?\\(```| | mt_rand存在整形溢出http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-0755; srand只有产生4294967295可能性
  |```md5\\s?\\(```| | 
  |```CRYPT_STD_DES|CRYPT_EXT_DES|CRYPT_MD5```| | 
 LFI/RFI| | |
