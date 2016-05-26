@@ -87,3 +87,22 @@ CREATE TABLE `projects` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='projects';
 ```
+
+cobra_task_info
+```
+CREATE TABLE `cobra_task_info` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `task_type` int(11) NOT NULL,
+  `create_time` int(11) NOT NULL,
+  `filename` varchar(255) DEFAULT NULL,
+  `level` smallint(6) NOT NULL,
+  `new_version` varchar(40) DEFAULT NULL,
+  `old_version` varchar(40) DEFAULT NULL,
+  `password` varchar(255) DEFAULT NULL,
+  `scan_type` smallint(6) NOT NULL,
+  `scan_way` smallint(6) NOT NULL,
+  `url` varchar(255) DEFAULT NULL,
+  `username` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
