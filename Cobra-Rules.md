@@ -44,7 +44,7 @@ XSS/CSRF| | |
  |```(echo|print|print_r|exit|die|printf|vprintf).*?\\s*\\$_((POST|GET)\\[.*?\\]|SERVER\\[.?(REQUEST_URI|QUERY_STRING))```| | 
 Object Injection|```unserialize\\s?\\(```| | https://www.owasp.org/index.php/PHP_Object_Injection
 Logic Bug| | |
- |```if\\s?\\(\\s?.*\\s?(?<!\\!)(?<!=)(?<!<)(?<!>)=(?!=)\\s?('|\").*('|\")\\s?\\)```| | 逻辑漏洞
+ |```if\\s?\\(\\s?.*\\s?(?<!\\!)(?<!=)(?<!<)(?<!>)=(?!=)\\s?('|\").*('|\")\\s?\\)```| | 低级逻辑漏洞: if($a == $b) 写成 if($a = $b)
 Information Leak|```phpinfo\\s?\\(|show_source\\s?\\(|highlight_file\\s?\\(```| | 
 ## Java
 todo
