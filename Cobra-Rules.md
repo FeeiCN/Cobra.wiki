@@ -1,13 +1,13 @@
 ## PHP
 Rule Name | Regex | Source | Description
----|---|---
-Dangerous Function|``````|
-File Include|``````|
-Header Injection|``````|
-XSS|``````|
-Logic Bug|``````|
-SQL Injection|``````|
-Weak Random|``````|
+---|---|---|---
+Dangerous Function|``````| |
+File Include|``````| |
+Header Injection|``````| |
+XSS|``````| |
+Logic Bug|``````| |
+SQL Injection|``````| |
+Weak Random|``````| |
 
 ## Java
 todo
