@@ -103,6 +103,7 @@ CREATE TABLE `cobra_task_info` (
   `scan_way` smallint(6) NOT NULL,
   `url` varchar(255) DEFAULT NULL,
   `username` varchar(255) DEFAULT NULL,
+  `branch` varchar(64) DEFAULT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
