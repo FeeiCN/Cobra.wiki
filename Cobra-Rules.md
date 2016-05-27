@@ -49,6 +49,24 @@ Information Leak|```phpinfo\\s?\\(|show_source\\s?\\(|highlight_file\\s?\\(```| 
 ## Java
 Rule Name | Regex | Source | Description
 ---|---|---|---
+Deprecated Function| | | 
+ |```System\\.loadLibrary\\(```| | System.loadLibrary()
+ |```X509Certificate\\[\\s?\\]\\s*getAcceptedIssuers\\(\\s?\\)```| | insecure certificate validation http://www.nakov.com/blog/2009/07/16/disable-certificate-validation-in-java-ssl-connections
+ |```response\\.sendFIle\\s?\\(|response\\s?\\(\\s?\\)\\.sendFile\\s?\\(```| |unsafe file access vert.x
+Input Validation| | | 
+ |```getParameterNames\\s?\\(|getParameter\\s?\\(|getParameterValues\\s?\\(|getParamaterMap\\s?\\(```| | 
+ |```session\\.setAttribute\\(\\\".*\\\",\\s*req(uest)?\\.getParameter\\(```| | 
+Command Execute|```getRuntime\\s?\\(```| | 
+Weak Algorithm|```\\.getInstance\\s?\\(\\s?\\\"(MD5|SHA-1)\\\"```| | 
+ |```Cipher....Instance\\s?\\(\\s?\\\".*ECB```| | ECB
+ |```Cipher.newInstance\\s?\\(\\s?\\\"DES|Cipher.getInstance\\s?\\(\\s?\\\"DES```| | DES
+ |```java\\.util\\.Random```| |random
+Resource Executable| | 
+ |```getIntent\\s\\(```| | 
+ |```openOrCreateDatabase\\s?\\(```| | 
+Buffer Overflow|```sun\\.misc\\.Unsafe```| | 
+Information Leak|```log(ger)?\\..*?\\(.*(([^a-z]ssn[^a-z])|getssn|ssn\\(|socialsecurity|taxid|email|e_mail|emailaddress|pass|amount|account|acct|address|phone|phonenumber|zip|postal)```| | 
+Stack Trace|```printStackTrace\\s?\\(```| | 
 
 ## JSP
 Rule Name | Regex | Source | Description
