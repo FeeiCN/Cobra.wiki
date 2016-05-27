@@ -47,11 +47,29 @@ Logic Bug| | |
  |```if\\s?\\(\\s?.*\\s?(?<!\\!)(?<!=)(?<!<)(?<!>)=(?!=)\\s?('|\").*('|\")\\s?\\)```| | 低级逻辑漏洞: if($a == $b) 写成 if($a = $b)
 Information Leak|```phpinfo\\s?\\(|show_source\\s?\\(|highlight_file\\s?\\(```| | 
 ## Java
-todo
+Rule Name | Regex | Source | Description
+---|---|---|---
 
 ## JSP
-todo
-
+Rule Name | Regex | Source | Description
+---|---|---|---
+LFI| | | 
+ |```<jsp:include[^>]*request\\.```| | 
+ |```(\\%\\@include[^>]*file\\=.*\\<\\%\\=.*|<jsp:include[^>]*)request\\.```| | 
+XSS| | | 
+ |```\\<\\%=\\s*request\\.(getParameter|getQueryString)\\s*\\(```| | 
+ |```\\<\\%=\\s*request\\.getQueryString\\(```| | 
+ |```\\<\\%=\\s*request\\.getParameter\\(```| | 
+ |```\\<\\%=\\s*request\\.get(?!(Parameter|QueryString)).*\\(```| | 
+ |```input.*type=(\\\"|\\')?hidden.*=.*request\\.get(Parameter|QueryString)```| | XSS/CSRF
+ |```out\\.println\\s*\\(\\s*request\\.get(Parameter|QueryString)\\s*\\(\\s*\\\"```| | XSS/CSRF
+ |```\\<\\%(\\s*print|=)\\s*request\\.get(Parameter|QueryString)\\s?\\(```| | XSS/CSRF
+Weak Function| | | 
+ |```\\.getInstance\\s?\\(\\s?\\\"(MD5|SHA-1)\\\"```| | 
+Header Injection| | | 
+ |```\\.addHeader\\s?\\(\\s?(\\'|\\\").*(\\'|\\\")\\s?,```| | | 
+Stack Trace| | | 
+ |```\\.printStackTrace\\s?\\(```| | | 
 ## HTML
 todo
 
