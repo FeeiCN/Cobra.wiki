@@ -25,6 +25,7 @@ Deprecated Function| |
  |```\\$HTTP_(SERVER|GET|POST|SESSION|ENV|COOKIE)_VARS|\\$HTTP_POST_FILES```| | 弃用函数
  |```mcrypt_generic_end\\s?\\(```| |弃用不安全的加密函数，使用mcrypt_generic_deinit替换
  |```mcrypt_cbc\\s?\\(|mcrypt_cfb\\s?\\(|mcrypt_ecb\\s?\\(|mcrypt_ofb\\s?\\(|mcrypt_encrypt\\s?\\(```| |弃用不安全的加密函数, 使用mcrypt_generic替换。
+ |```dd\\s?\\(```| | dd()
 Weak Function| | |
  |```uniqid\\s?\\(```| | uniqid() 是以微妙计算出的唯一ID，但由于时间戳是可以遍历的，所以建议不要用它作为随机数种子。
  |```mt_rand\\s?\\(|srand\\s?\\(```| | mt_rand存在整形溢出http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-0755; srand只有产生4294967295可能性
