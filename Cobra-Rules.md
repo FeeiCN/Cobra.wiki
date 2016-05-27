@@ -1,4 +1,6 @@
 ## PHP
+Extensions: php, php3, php4, php5
+
 Rule Name | Regex | Source | Description
 ---|---|---|---
 SQL Injection| | |
@@ -47,7 +49,10 @@ Object Injection|```unserialize\\s?\\(```| | https://www.owasp.org/index.php/PHP
 Logic Bug| | |
  |```if\\s?\\(\\s?.*\\s?(?<!\\!)(?<!=)(?<!<)(?<!>)=(?!=)\\s?('|\").*('|\")\\s?\\)```| | 低级逻辑漏洞: if($a == $b) 写成 if($a = $b)
 Information Leak|```phpinfo\\s?\\(|show_source\\s?\\(|highlight_file\\s?\\(```| | 
+
 ## Java
+Extensions:java
+
 Rule Name | Regex | Source | Description
 ---|---|---|---
 Deprecated Function| | | 
@@ -70,6 +75,8 @@ Information Leak|```log(ger)?\\..*?\\(.*(([^a-z]ssn[^a-z])|getssn|ssn\\(|socials
 Stack Trace|```printStackTrace\\s?\\(```| | 
 
 ## JSP
+Extensions: jsp
+
 Rule Name | Regex | Source | Description
 ---|---|---|---
 LFI| | | 
@@ -91,11 +98,15 @@ Stack Trace| | |
  |```\\.printStackTrace\\s?\\(```| | | 
 
 ## HTML
+Extensions: htm, html
+
 Rule Name | Regex | Source | Description
 ---|---|---|---
 Sensitive Information|```<input.*\\'?\\\"?hidden\\'?\\\"?```| | 
 
 ## Javascript
+Extensions: js
+
 Rule Name | Regex | Source | Description
 ---|---|---|---
 Logic Bug| | | 
