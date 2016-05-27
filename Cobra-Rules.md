@@ -88,8 +88,11 @@ Header Injection| | |
  |```\\.addHeader\\s?\\(\\s?(\\'|\\\").*(\\'|\\\")\\s?,```| | | 
 Stack Trace| | | 
  |```\\.printStackTrace\\s?\\(```| | | 
+
 ## HTML
-todo
+Rule Name | Regex | Source | Description
+---|---|---|---
+Sensitive Information|```<input.*\\'?\\\"?hidden\\'?\\\"?```| | 
 
 ## Javascript
 Rule Name | Regex | Source | Description
