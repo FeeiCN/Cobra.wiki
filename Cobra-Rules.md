@@ -92,7 +92,20 @@ Stack Trace| | |
 todo
 
 ## Javascript
-todo
+Rule Name | Regex | Source | Description
+---|---|---|---
+Logic Bug| | | 
+ |```if\\s?\\(\\s?.*\\s?(?<!\\!)(?<!=)(?<!<)(?<!>)=(?!=)\\s?('|\").*('|\")\\s?\\)```| |if a=a
+Weak Function| | | 
+ |```Math\\.random\\s?\\(```| | 
+ |```\\.postMessage\\s?\\(.*\\,.*\\*.*\\)```| | http://www.hpenterprisesecurity.com/vulncat/en/vulncat/index.html
+ |```location\\.replace```| | location.replace
+ |```\\.innerHTML```| |.innerHTML
+ |```eval\\s?\\(```| | 
+ |```document\\.write```| | 
+ |```localStorage\\.```| |localsStorage
+ |```ws:\\\/\\\/```| |web socket
+ |```navigator.geolocation.getCurrentPosition```| |privacy geolocation
 
 ## TODO
 ASP.Net / ASP / C / C++ / Objective C / Python / Ruby / Visual Basic
