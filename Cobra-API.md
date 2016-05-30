@@ -1,4 +1,5 @@
 {url} = http://cobra.wufeifei.com
+{key} = *************************
 
 ## add
 add scan task to cobra
@@ -11,6 +12,7 @@ add scan task to cobra
 #### Parameters
 Name | Method | Optional | Type | Comment
 ---|---|---|---|---
+key | POST | False | 'string' | Key
 name | POST | False | 'string' | Project Name
 type | POST | False | 'string' | Project Type (tesla/java/php)
 repository | POST | False | 'string' | Git/SVN URL
@@ -67,6 +69,7 @@ get scan status
 #### Parameters
 Name | Method | Optional | Type | Comment
 ---|---|---|---|---
+key | POST | False | 'string' | Key
 scan_id | POST | False | 'string' | Scan ID
 
 #### Response Values
