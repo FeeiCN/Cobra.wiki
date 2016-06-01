@@ -1,3 +1,9 @@
+Start Cobra Web Server Service
 ```
-$ cobra --help
+$ python cobra.py start
+```
+
+Scan Directory
+```
+$ python cobra.py scan -t /path/to/
 ```
