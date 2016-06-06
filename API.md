@@ -13,14 +13,10 @@ add scan task to cobra
 Name | Method | Optional | Type | Comment
 ---|---|---|---|---
 key | POST | False | 'string' | Key
-name | POST | False | 'string' | Project Name
-type | POST | False | 'string' | Project Type (tesla/java/php)
-repository | POST | False | 'string' | Git/SVN URL
+target | POST | False | 'string' | Git/SVN URL
 branch | POST | False | 'string' | Code Branch
-version | POST | False | 'string' | Branch Version
-online_version | POST | True | 'string' | Branch Online Version
-files | POST | True | file_path:online_version | Files
-author | POST | True | 'string' | Author
+old_version | POST | False | 'string' | Old Branch Version(online version)
+new_version | POST | True | 'string' | New Branch Version(current version)
 
 #### Response Values
 JSON
@@ -41,6 +37,7 @@ Code | Mean
 1004|repository empty
 1005|branch empty
 1006|version empty
+4001|git clone error
 4444|unknown error
 
 #### Examples
