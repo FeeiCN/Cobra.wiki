@@ -1,7 +1,12 @@
+* [Introduction](https://github.com/wufeifei/cobra/wiki/Home)
 * [Installation](https://github.com/wufeifei/cobra/wiki/Installation)
 * Usage
  - [Common Line Mode](https://github.com/wufeifei/cobra/wiki/Command-Line-Mode)
 * Architecture
  - [Tables](https://github.com/wufeifei/cobra/wiki/Tables)
  - [Rules](https://github.com/wufeifei/cobra/wiki/Rules)
+ - [Vulnerabilities](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
+ - [Scan Types](https://github.com/wufeifei/cobra/wiki/Scan-Types)
+ - [Support Language](https://github.com/wufeifei/cobra/wiki/Support-Language)
 * [API](https://github.com/wufeifei/cobra/wiki/API)
+* [Changelog](https://github.com/wufeifei/cobra/wiki/Changelog)
