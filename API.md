@@ -24,26 +24,16 @@ JSON
 {
     status: 1001,
     result: {
+        msg: 'success',
         scan_id: '34b9a295d037d47eec3952e9dcdb6b2b'
     }
 }
 ```
-#### Errors/Exceptions
-Code | Mean
----|---
-1001| Success
-1002| name empty
-1003|type empty
-1004|repository empty
-1005|branch empty
-1006|version empty
-4001|git clone error
-4444|unknown error
 
 #### Examples
 Use curl for test
 ```
-curl -X POST "name=test" http://cobra.wufeifei.com/add
+curl -H "Content-Type: application/json" -X POST -d '{"key":"you key", "target":"https://github.com/wufeifei/grw.git","branch":"master"}' http://cobra.wufeifei.com/api/add
 ```
 Response
 ```
@@ -97,7 +87,7 @@ Code | Mean
 #### Examples
 Use curl for test
 ```
-curl -X POST "scan_id=34b9a295d037d47eec3952e9dcdb6b2b" http://cobra.wufeifei.com/status
+curl -H "Content-Type: application/json" -X POST -d '{"key":"your key", "scan_id":"24"}' http://cobra.wufeifei.com/api/status
 ```
 Response
 ```
@@ -105,7 +95,8 @@ Response
     status: 1001,
     result: {
         status: 'info',
-        report: 'http://cobra.wufeifei.com/report=34b9a295d037d47eec3952e9dcdb6b2b'
+        text: '通过(部分存在风险，建议优化!)',
+        report: 'http://cobra.wufeifei.com/report/123'
     }
 }
 ```
