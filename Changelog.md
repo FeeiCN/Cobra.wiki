@@ -1,4 +1,4 @@
-### v0.2 (06/08/2016)
+### v1.1 (06/08/2016)
 - **[completed]** scan api
 - **[completed]** auth login
 - **[improves]** scan rules (filter annotation/regex:\b/rule repair)
@@ -7,7 +7,7 @@
 - **[improves]** UI
 - **[add]** level for scan result
 
-### v0.1 (06/03/2016)
+### v1.0 (06/03/2016)
 - **[completed]** scan flow
 - **[completed]** whitelist manage
 - **[completed]** vuls manage
