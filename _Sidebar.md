@@ -3,6 +3,7 @@
 * Usage
  - [Common Line Mode](https://github.com/wufeifei/cobra/wiki/Command-Line-Mode)
 * Architecture
+ - [Framework](https://github.com/wufeifei/cobra/wiki/Framework)
  - [Tables](https://github.com/wufeifei/cobra/wiki/Tables)
  - [Rules](https://github.com/wufeifei/cobra/wiki/Rules)
  - [Vulnerabilities](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
