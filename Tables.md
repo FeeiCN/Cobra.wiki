@@ -31,20 +31,6 @@ CREATE TABLE `results` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='vulnerabilities scan results'
 ```
 
-Scans
-```
-CREATE TABLE `scans` (
-  `id` int(11) unsigned NOT NULL AUTO_INCREMENT COMMENT 'scan id',
-  `project_id` int(11) DEFAULT NULL COMMENT 'project id',
-  `files` int(11) DEFAULT NULL COMMENT 'scan files',
-  `statistic` varchar(512) DEFAULT NULL COMMENT 'statistic',
-  `remark` varchar(128) DEFAULT NULL COMMENT 'remark',
-  `created_at` datetime DEFAULT NULL COMMENT 'create time',
-  `updated_at` datetime DEFAULT NULL COMMENT 'update time',
-  PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='scans';
-```
-
 Vuls
 ```
 CREATE TABLE `vuls` (
