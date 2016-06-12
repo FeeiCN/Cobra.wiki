@@ -1,3 +1,9 @@
+### v1.2 (06/12/2016)
+- **[add]** dashboard(statistic data)
+- **[completed]** languages manage
+- **[improves]** scan engine
+- **[improves]** code syntax and log
+
 ### v1.1 (06/08/2016)
 - **[completed]** scan api
 - **[completed]** auth login
