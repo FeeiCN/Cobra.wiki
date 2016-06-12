@@ -1,9 +1,18 @@
+### v0.2 (06/08/2016)
+- **[completed]** scan api
+- **[completed]** auth login
+- **[improves]** scan rules (filter annotation/regex:\b/rule repair)
+- **[improves]** manage pagination and filter
+- **[improves]** code syntax
+- **[improves]** UI
+- **[add]** level for scan result
+
 ### v0.1 (06/03/2016)
-- scan flow
-- whitelist manage
-- vuls manage
-- rules manage
-- projects manage
-- static code scan engine
-- report page
-- design tables
+- **[completed]** scan flow
+- **[completed]** whitelist manage
+- **[completed]** vuls manage
+- **[completed]** rules manage
+- **[completed]** projects manage
+- **[completed]** static code scan engine
+- **[completed]** report page
+- **[completed]** design tables
