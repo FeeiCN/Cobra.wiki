@@ -1,4 +1,4 @@
-{url} = http://cobra.wufeifei.com
+{url} = http://cobra.wufeifei.com/api/
 {key} = *************************
 
 ## add
