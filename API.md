@@ -25,7 +25,8 @@ JSON
     status: 1001,
     result: {
         msg: 'success',
-        scan_id: '34b9a295d037d47eec3952e9dcdb6b2b'
+        scan_id: '34b9a295d037d47eec3952e9dcdb6b2b',
+        project_id: 1
     }
 }
 ```
@@ -94,9 +95,10 @@ Response
 {
     status: 1001,
     result: {
-        status: 'info',
-        text: '通过(部分存在风险，建议优化!)',
-        report: 'http://cobra.wufeifei.com/report/123'
+        status: 'info', // 状态
+        text: '通过(部分存在风险，建议优化!)', // 描述
+        report: 'http://cobra.wufeifei.com/report/123', // 报告地址
+        allow_deploy: true // 是否允许发布
     }
 }
 ```
