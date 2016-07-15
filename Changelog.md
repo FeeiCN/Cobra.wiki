@@ -1,3 +1,7 @@
+### v1.3 (07/14/2016)
+- **[add]** manage task
+- **[improves]** code structure
+
 ### v1.2 (06/12/2016)
 - **[add]** dashboard(statistic data)
 - **[completed]** languages manage
