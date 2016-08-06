@@ -21,7 +21,7 @@
 
 提供自助操作界面供扫描，同时也提供标准全功能[API](https://github.com/wufeifei/cobra/wiki/API)接口供第三方系统调用（比如发布系统）
 ![Cobra Framework](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/FRAMEWORK.png)
-![Cobra Manual](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/SCREENSHOT.gif)
+![Cobra Manual](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/MANUAL.png)
 
 ### 0x03 漏洞类型
 
@@ -30,6 +30,8 @@
 
 扫描文件涵盖所有常见文件类型，注册检测规则支持Java、PHP两种语言。
 具体参见[Cobra Support Language](https://github.com/wufeifei/cobra/wiki/Support-Language)
+
+另外扫描的准确度、范围都是受各自开启的规则数影响的。
 
 ### 0x04 扫描过程
 
@@ -52,6 +54,6 @@
 2. 白名单 - 某些状态下我们需要某个规则对某个文件的某行放行（比如某些框架层的eval($cmd)），则可以使用白名单
 
 TODO
-- 完善安装流程
-- 导出表结构
-- 同步扫描规则
+- 完善安装流程文档
+- 导出表结构文件
+- 同步通用扫描规则
