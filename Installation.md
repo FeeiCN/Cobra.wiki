@@ -4,13 +4,37 @@ git clone https://github.com/wufeifei/cobra.git
 cd cobra/
 ```
 
-## Install Dependencies
+## Install System Dependents
+```
+# Python
+[sudo] yum install Python-devel
 
-Python Modules
+# MySQL
+[sudo] yum install MySQL-python
+[sudo] yum install mysql-devel
+
+# PIP
+[sudo] yum install epel-release
+[sudo] yum install python-pip
+
+# gcc-c++
+[sudo] yum install gcc-c++
 ```
-sudo pip install -r requirements.txt
+
+## On Mac OS X
 ```
-Install Cloc
+# grep
+brew install ggrep
+
+# find
+brew install findutils
+```
+
+## Install Python Dependents
+```
+cd /path/to/cobra
+[sudo] pip install -r requirements.txt
+```
 
 ## Config Database(mysql) And Source db.sql
 ```
