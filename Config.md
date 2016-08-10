@@ -1,3 +1,6 @@
+> 将cobra根目录下的config.sample改名为config，并按照以下描述进行配置。
+
+```
 [cobra]
 #
 # 配置Cobra运行的域名，没有则无需配置
@@ -49,3 +52,4 @@ password:
 [git]
 username:
 password:
+```
