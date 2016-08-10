@@ -1,17 +1,19 @@
-#### 1. Diff Scan
+#### 1. 对比扫描
 
-By comparing with the online code or the previous submission to find out the change code, and then only the changes to scan the code.
+根据版本号比对改动的地方，只扫描改动的地方
 
-##### Advantages and disadvantages
-Scanning speed, can immediately know the results of the scan. But the scanning range is small.
+##### 利弊
+扫描速度快，能够及时知道扫描结果。
 
-##### Scene
-for the daily release, we need to quickly know that this is the existence of the risk of the code, using the contrast scan will be able to know the results for the first time.
+##### 使用场景
+日常发布的时候，我们需要快速的知道本次发布的版本和上次发布的版本的改动记录，并扫描其中存在的漏洞。
 
-#### 2. Full Scan
-By playing the compression package or send Git/SVN address, decompression, download the project will be all the code for the full scan.
+#### 2. 全量扫描
+会扫描整个项目代码
 
-##### Advantages and disadvantages
-The scan speed is slow, but a comprehensive scan.
-##### Scene
-The whole volume scan can be used for items that are not frequently published in history.
+##### 利弊
+扫描速度会慢一点，无法及时的知道扫描结果。
+但扫描的结果会更加完善。
+
+##### 使用场景
+针对某个项目进行审计的时候，可以使用全量扫描出一份代码安全审计报告。
