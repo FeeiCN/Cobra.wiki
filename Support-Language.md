@@ -1,3 +1,4 @@
+> 如果你发现有新的语言和后缀，请通过[建议](https://github.com/wufeifei/cobra/issues/new)提供给我们。
 
 语言|后缀
 --- | ---
