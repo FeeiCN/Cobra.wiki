@@ -13,7 +13,7 @@
 * 漏洞类型
  - [漏洞类型](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
 * 语言类型
-- [语言类型](https://github.com/wufeifei/cobra/wiki/Support-Language)
+ - [语言类型](https://github.com/wufeifei/cobra/wiki/Support-Language)
 * 关于Cobra
  - [贡献者](https://github.com/wufeifei/cobra/graphs/contributors)
  - [版本历史](https://github.com/wufeifei/cobra/releases)
