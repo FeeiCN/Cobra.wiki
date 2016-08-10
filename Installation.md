@@ -1,10 +1,10 @@
-## Clone Code
+## 下载代码
 ```
 git clone https://github.com/wufeifei/cobra.git
 cd cobra/
 ```
 
-## Install System Dependents
+## 安装系统依赖
 ```
 # Python
 [sudo] yum install Python-devel
@@ -21,7 +21,7 @@ cd cobra/
 [sudo] yum install gcc-c++
 ```
 
-## On Mac OS X
+## 额外安装（如果在Mac OS X下）
 ```
 # grep
 brew install ggrep
@@ -30,27 +30,27 @@ brew install ggrep
 brew install findutils
 ```
 
-## Install Python Dependents
+## 安装Python依赖
 ```
-cd /path/to/cobra
+# Python目录下
 [sudo] pip install -r requirements.txt
 ```
 
-## Config Cobra
+## 配置Cobra
 ```
 cp config.example config
 vim config
 ```
 
-## Initialize Database Structure & data
+## 初始化数据库表结构和数据
 ```
 python cobra.py install
 ```
 
-## Start Cobra
+## 启动Cobra
 ```
 python cobra.py start
 ```
 
-## Next Step
-- [Usage Cobra](https://github.com/wufeifei/cobra/wiki/Usage)
+## 下一步
+- [使用Cobra](https://github.com/wufeifei/cobra/wiki/Usage)
