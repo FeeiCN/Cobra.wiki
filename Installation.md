@@ -52,5 +52,5 @@ python cobra.py install
 python cobra.py start
 ```
 
-## Usage
-- [Cobra Usage](https://github.com/wufeifei/cobra/wiki/Usage)
+## Next Step
+- [Usage Cobra](https://github.com/wufeifei/cobra/wiki/Usage)
