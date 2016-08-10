@@ -1,18 +1,19 @@
-* [Introduction](https://github.com/wufeifei/cobra/wiki/Home)
-* [Installation](https://github.com/wufeifei/cobra/wiki/Installation)
-* Usage
- - [Manual Scan Mode](https://github.com/wufeifei/cobra/wiki/Usage) 
- - [API Mode](https://github.com/wufeifei/cobra/wiki/API)
- - [Common Line Mode](https://github.com/wufeifei/cobra/wiki/Command-Line-Mode)
-* Architecture
- - [Framework](https://github.com/wufeifei/cobra/wiki/Framework)
- - [Tables](https://github.com/wufeifei/cobra/wiki/Tables)
- - [Scan Types](https://github.com/wufeifei/cobra/wiki/Scan-Types)
- - [Support Language](https://github.com/wufeifei/cobra/wiki/Support-Language)
-* Rules
- - [Rules](https://github.com/wufeifei/cobra/wiki/Rules)
-* Vulnerabilities
- - [Vulnerabilities](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
-* About
- - [Author](https://github.com/wufeifei/cobra/wiki/Author)
- - [Changelog](https://github.com/wufeifei/cobra/releases)
+* [背景介绍](https://github.com/wufeifei/cobra/wiki/Home)
+* [安装方式](https://github.com/wufeifei/cobra/wiki/Installation)
+* Cobra用法
+ - [界面扫描](https://github.com/wufeifei/cobra/wiki/Usage) 
+ - [API接口](https://github.com/wufeifei/cobra/wiki/API)
+ - [命令行模式](https://github.com/wufeifei/cobra/wiki/Command-Line-Mode)
+* 系统架构
+ - [整体框架](https://github.com/wufeifei/cobra/wiki/Framework)
+ - [数据表结构](https://github.com/wufeifei/cobra/wiki/Tables)
+ - [扫描方式](https://github.com/wufeifei/cobra/wiki/Scan-Types)
+* 扫描规则
+ - [扫描规则](https://github.com/wufeifei/cobra/wiki/Rules)
+* 漏洞类型
+ - [漏洞类型](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
+* 语言类型
+- [语言类型](https://github.com/wufeifei/cobra/wiki/Support-Language)
+* 关于Cobra
+ - [贡献者](https://github.com/wufeifei/cobra/graphs/contributors)
+ - [版本历史](https://github.com/wufeifei/cobra/releases)
