@@ -185,7 +185,5 @@
 1. 优化规则 - 通过对误报的分析去优化规则的检测逻辑
 2. 白名单 - 某些状态下我们需要某个规则对某个文件的某行放行（比如某些框架层的eval($cmd)），则可以使用白名单
 
-TODO
-- 完善安装流程文档
-- 导出表结构文件
-- 同步通用扫描规则
+### Next Step
+- [Install Cobra](https://github.com/wufeifei/cobra/wiki/Installation)
