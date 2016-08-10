@@ -51,3 +51,6 @@ python cobra.py install
 ```
 python cobra.py start
 ```
+
+## Usage
+- [Cobra Usage](https://github.com/wufeifei/cobra/wiki/Usage)
