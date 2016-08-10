@@ -36,7 +36,7 @@ brew install findutils
 [sudo] pip install -r requirements.txt
 ```
 
-## 配置Cobra
+## 配置Cobra（[Cobra配置方法](https://github.com/wufeifei/cobra/wiki/Config)）
 ```
 cp config.example config
 vim config
