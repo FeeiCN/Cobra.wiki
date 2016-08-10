@@ -1,11 +1,28 @@
-### The development of language and support framework
-In view of our current online projects mainly for PHP and JAVA, so we will support the two languages in a period.
-And do a good job of our current framework for compatibility, to ensure that we can cover most of the business online.
 
-Developer of Language|Framework
+语言|后缀
 --- | ---
-PHP|	Kohana、Laravel
-Java|	Spring、Struts
-JSP|
-Html|
-Javascript|
+php|```.php|.php3|.php4|.php5```
+jsp|```.jsp```
+java|```.java```
+html|```.html|.htm|.phps|.phtml```
+js|```.js```
+backup|```.zip|.bak|.tar|.tar.gz|.rar```
+xml|```.xml```
+image|```.jpg|.png|.bmp|.gif|.ico|.cur```
+font|```.eot|.otf|.svg|.ttf|.woff```
+css|```.css|.less|.scss|.styl```
+exe|```.exe```
+shell|```.sh```
+log|```.log```
+text|```.txt|.text```
+flash|```.swf```
+yml|```.yml```
+cert|```.p12|.crt|.key|.pfx|.csr```
+psd|```.psd```
+iml|```.iml```
+spf|```.spf```
+markdown|```.md```
+office|```.doc|.docx|.wps|.rtf|.csv|.xls|.ppt```
+bat|```.bat```
+PSD|```.psd```
+Thumb|```.db```
