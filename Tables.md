@@ -1,7 +1,7 @@
-## Table Flow
-![](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/TABLE_FLOW.jpg)
+## Cobra数据流转流程
+![Cobra数据流转流程](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/TABLE_FLOW.jpg)
 
-Auth
+Auth - API-KEY表
 ```
 CREATE TABLE `auth` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -14,7 +14,7 @@ CREATE TABLE `auth` (
   UNIQUE KEY `name` (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ```
-Ext
+Ext - 后缀分布统计表
 ```
 CREATE TABLE `ext` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -29,7 +29,7 @@ CREATE TABLE `ext` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ```
 
-Languages
+Languages - 语言与后缀表
 ```
 CREATE TABLE `languages` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -40,7 +40,7 @@ CREATE TABLE `languages` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ```
 
-Projects
+Projects - 项目信息表
 ```
 CREATE TABLE `projects` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -55,7 +55,7 @@ CREATE TABLE `projects` (
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4;
 ```
 
-Results
+Results - 扫描结果表
 ```
 CREATE TABLE `results` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -71,7 +71,7 @@ CREATE TABLE `results` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ```
 
-Rules
+Rules - 扫描规则表
 ```
 CREATE TABLE `rules` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -91,7 +91,7 @@ CREATE TABLE `rules` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
-Tasks
+Tasks - 扫描任务表
 ```
 CREATE TABLE `tasks` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -113,7 +113,7 @@ CREATE TABLE `tasks` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
-User
+User - 管理员账号密码表
 ```
 CREATE TABLE `user` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -129,7 +129,7 @@ CREATE TABLE `user` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ```
 
-Vuls
+Vuls - 漏洞类型表
 ```
 CREATE TABLE `vuls` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -142,7 +142,7 @@ CREATE TABLE `vuls` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
-Whitelist
+Whitelist - 白名单表
 ```
 CREATE TABLE `whitelist` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
