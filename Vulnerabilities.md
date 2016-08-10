@@ -1,4 +1,4 @@
-A major sweep some of the more common and difficult to put an end to the loopholes, the follow-up to support a number of dynamic scanning.
+> 如果你有新的漏洞类型，请通过[Issue](https://github.com/wufeifei/cobra/issues/new)反馈给我们。
 
 Item | Remark
 --- | ---
