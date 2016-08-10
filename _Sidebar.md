@@ -7,8 +7,12 @@
 * Architecture
  - [Framework](https://github.com/wufeifei/cobra/wiki/Framework)
  - [Tables](https://github.com/wufeifei/cobra/wiki/Tables)
- - [Rules](https://github.com/wufeifei/cobra/wiki/Rules)
- - [Vulnerabilities](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
  - [Scan Types](https://github.com/wufeifei/cobra/wiki/Scan-Types)
  - [Support Language](https://github.com/wufeifei/cobra/wiki/Support-Language)
-* [Changelog](https://github.com/wufeifei/cobra/wiki/Changelog)
+* Rules
+ - [Rules](https://github.com/wufeifei/cobra/wiki/Rules)
+* Vulnerabilities
+ - [Vulnerabilities](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
+* About
+ - [Author](https://github.com/wufeifei/cobra/wiki/Author)
+ - [Changelog](https://github.com/wufeifei/cobra/releases)
