@@ -36,16 +36,15 @@ cd /path/to/cobra
 [sudo] pip install -r requirements.txt
 ```
 
-## Config Database(mysql) And Source db.sql
-```
-mysql -uroot -p
-mysql> source /path/your/cobra/db.sql
-```
-
 ## Config Cobra
 ```
 cp config.example config
 vim config
+```
+
+## Initialize Database Structure & data
+```
+python cobra.py install
 ```
 
 ## Start Cobra
