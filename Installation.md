@@ -52,5 +52,8 @@ python cobra.py install
 python cobra.py start
 ```
 
+## 常见安全问题
+- https://github.com/wufeifei/cobra/wiki/Error
+
 ## 下一步
 - [使用Cobra](https://github.com/wufeifei/cobra/wiki/Usage)
