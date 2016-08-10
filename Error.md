@@ -1,4 +1,4 @@
-### MySQL常见错误
+## MySQL
 
 |Code|Reason|
 |---|---|
