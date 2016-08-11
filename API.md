@@ -26,7 +26,7 @@ new_version | POST | True | 'string' | New Branch Version(current version)
 JSON
 ```
 {
-    status: 1001,
+    code: 1001,
     result: {
         msg: 'success',
         scan_id: '34b9a295d037d47eec3952e9dcdb6b2b',
@@ -43,7 +43,7 @@ curl -H "Content-Type: application/json" -X POST -d '{"key":"you key", "target":
 Response
 ```
 {
-    status: 1001,
+    code: 1001,
     result: {
         scan_id: '34b9a295d037d47eec3952e9dcdb6b2b'
     }
