@@ -35,7 +35,7 @@ secret_key: your_secret_key
 # 不需要 \ /符号
 directory: /tmp/cobra
 # 支持上传的后缀
-extensions: .tar.gz|.rar|.zip
+extensions: tar.gz|rar|zip
 # 最大上传大小
 max_size: 200
 
