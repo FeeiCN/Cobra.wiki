@@ -29,9 +29,15 @@ logs_directory: logs
 # 加密Key（设置为32位md5值）
 secret_key:
 
+
+[upload]
 # 被扫描代码的存放位置
 # 不需要 \ /符号
-upload_directory: uploads
+directory: uploads
+# 支持上传的后缀
+extensions: .tar.gz|.rar|.zip
+# 最大上传大小
+max_size: 200
 
 #
 # 数据库配置
