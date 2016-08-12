@@ -43,7 +43,7 @@ max_size: 200
 # 数据库配置
 #
 [database]
-mysql: mysql+mysqldb://root:@127.0.0.1:3306/cobra
+mysql: mysql+mysqldb://root:yourpassword@127.0.0.1:3306/cobra
 
 #
 # SVN账号配置
