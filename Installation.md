@@ -23,10 +23,10 @@ cd cobra/
 
 ## 额外安装（如果在Mac OS X下）
 ```
-# grep
-brew install ggrep
+# grep(gnu)
+brew install homebrew/dupes/grep
 
-# find
+# find(gnu)
 brew install findutils
 ```
 
