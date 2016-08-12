@@ -16,6 +16,6 @@
 * 语言类型
  - [语言类型](https://github.com/wufeifei/cobra/wiki/Support-Language)
 * 关于Cobra
+ - [**规则贡献者**](https://github.com/wufeifei/cobra/wiki/Rules_Rank)
  - [代码贡献者](https://github.com/wufeifei/cobra/graphs/contributors)
- - [规则贡献者](https://github.com/wufeifei/cobra/wiki/Rules_Rank)
  - [版本历史](https://github.com/wufeifei/cobra/releases)
