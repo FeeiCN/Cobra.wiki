@@ -9,6 +9,7 @@
  - [整体框架](https://github.com/wufeifei/cobra/wiki/Framework)
  - [数据表结构](https://github.com/wufeifei/cobra/wiki/Tables)
  - [扫描方式](https://github.com/wufeifei/cobra/wiki/Scan-Types)
+ - [检测漏洞URI](https://github.com/wufeifei/cobra/wiki/detection)
 * 扫描规则
  - [扫描规则](https://github.com/wufeifei/cobra/wiki/Rules)
 * 漏洞类型
