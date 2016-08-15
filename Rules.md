@@ -7,8 +7,8 @@ _本章节正在补充完善，请持续关注!_
 |---|---|---|---|---|---|---|
 |PHP||||||
 ||XSS|||||
-|||通用输出入参反射型XSS|[@Feei](https://github.com/wufeifei)|100%|暂未开放下载|
-|||通用未过滤XSS|[@Feei](https://github.com/wufeifei)|100%|暂未开放下载|
+|||通用输出入参反射型XSS|[@Feei](https://github.com/wufeifei)|未知|整理中|
+|||通用未过滤XSS|[@Feei](https://github.com/wufeifei)|未知|整理中|
 ||SSRF|||||
 ||Logic Bug|||||
 ||Stack Trace|||||
