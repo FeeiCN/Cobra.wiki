@@ -3,13 +3,12 @@
 _本章节正在补充完善，请持续关注!_
 
 ## 扫描规则列表 ([点击下载全部扫描规则]())
-|支持语言|类型|规则|贡献者|准确率|下载|
+|支持语言|类型|规则|贡献者|准确率|规则|
 |---|---|---|---|---|---|---|
 |PHP||||||
 ||XSS|||||
-|||通用输出入参反射型XSS|[@Feei](https://github.com/wufeifei)|未知|整理中|
-|||通用未过滤XSS|[@Feei](https://github.com/wufeifei)|未知|整理中|
 ||SSRF|||||
+|||CURL|[@Feei](http://wufeifei.com)|100%|https://github.com/wufeifei/cobra/wiki/rule_ssrf_curl||
 ||Logic Bug|||||
 ||Stack Trace|||||
 ||Deprecated Function|||||
