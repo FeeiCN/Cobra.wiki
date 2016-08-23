@@ -8,7 +8,7 @@ _本章节正在补充完善，请持续关注!_
 |PHP||||||
 ||XSS|||||
 ||SSRF|||||
-|||CURL|[@Feei](http://wufeifei.com)|100%|https://github.com/wufeifei/cobra/wiki/rule_ssrf_curl||
+|||CURL|[@Feei](http://wufeifei.com)|100%|[CURL SSRF](https://github.com/wufeifei/cobra/wiki/rule_ssrf_curl)|
 ||Logic Bug|||||
 ||Stack Trace|||||
 ||Deprecated Function|||||
