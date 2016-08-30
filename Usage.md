@@ -4,13 +4,13 @@
 http://127.0.0.1:5000 （此处域名和端口根据你的config文件而定）
 ```
 
-![Cobra手动扫描界面](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/MANUAL.png)
+![Cobra手动扫描界面](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/MANUAL.png)
 
 ## 扫描报告
 ```
 http://127.0.0.1:5000/report/1
 ```
-![Cobra扫描报告](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/REPORT.png)
+![Cobra扫描报告](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/REPORT.png)
 
 ## Cobra管理后台
 ```
@@ -20,4 +20,4 @@ http://127.0.0.1:5000/admin/index
 ```
 admin / admin123456!@#
 ```
-![Cobra Manage Page](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/MANAGE.png)
+![Cobra Manage Page](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/MANAGE.png)
