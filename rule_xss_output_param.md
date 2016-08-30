@@ -10,3 +10,12 @@
 ### block_repair
 ```
 ```
+
+### location_test_text
+``php
+echo $_GET['test'];
+---
+print_r($_GET['test']);
+---
+print true ? $_GET['a'] : $_GET['b'];
+```
