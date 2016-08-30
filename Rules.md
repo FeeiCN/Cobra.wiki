@@ -21,15 +21,3 @@ _本章节正在补充完善，请持续关注!_
 |PSD||||||
 |Thumb||||||
 |log||||||
-
-## 规则来源
-
-### SonarQube
-- [SonarQube Home](https://github.com/SonarSource/sonarqube)
-- [SonarQube Rule List](http://dist.sonarsource.com/reports/coverage/cwe/squid_cwe_coverage.html)
-- [SonarQube Rule Source](https://github.com/SonarSource/sonar-java/tree/master/java-checks/src/main/java/org/sonar/java/checks)
-
-### RIPS
-- [RIPS Rules](https://github.com/ripsscanner/rips/blob/master/config/help.php)
-- [RIPS Sinks](https://github.com/ripsscanner/rips/blob/master/config/sinks.php)
-- [RIPS Sources](https://github.com/ripsscanner/rips/blob/master/config/sources.php)
