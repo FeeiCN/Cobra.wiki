@@ -12,6 +12,7 @@
  - [扫描引擎](https://github.com/wufeifei/cobra/wiki/scan-engine)
  - [检测漏洞URI](https://github.com/wufeifei/cobra/wiki/detection)
 * 扫描规则
+ - [设计思路](https://github.com/wufeifei/cobra/wiki/%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF)
  - [扫描规则](https://github.com/wufeifei/cobra/wiki/Rules)
 * 漏洞类型
  - [漏洞类型](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
