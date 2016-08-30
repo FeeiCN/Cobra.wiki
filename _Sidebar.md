@@ -14,6 +14,7 @@
 * 扫描规则
  - [设计思路](https://github.com/wufeifei/cobra/wiki/%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF)
  - [扫描规则](https://github.com/wufeifei/cobra/wiki/Rules)
+ - [规则来源](https://github.com/wufeifei/cobra/wiki/%E8%A7%84%E5%88%99%E6%9D%A5%E6%BA%90)
 * 漏洞类型
  - [漏洞类型](https://github.com/wufeifei/cobra/wiki/Vulnerabilities)
 * 语言类型
