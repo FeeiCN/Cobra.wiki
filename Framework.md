@@ -1,1 +1,1 @@
-![Framework](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/FRAMEWORK.png)
+![Framework](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/FRAMEWORK.png)
