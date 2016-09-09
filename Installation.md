@@ -19,6 +19,14 @@ cd cobra/
 
 # gcc-c++
 [sudo] yum install gcc-c++
+
+# Cloc (任选其一)
+npm install -g cloc                    # https://www.npmjs.com/package/cloc
+sudo apt-get install cloc              # Debian, Ubuntu
+sudo yum install cloc                  # Red Hat, Fedora
+sudo pacman -S cloc                    # Arch
+sudo pkg install cloc                  # FreeBSD
+sudo port install cloc                 # Mac OS X with MacPorts
 ```
 
 ## 额外安装（如果在Mac OS X下）
