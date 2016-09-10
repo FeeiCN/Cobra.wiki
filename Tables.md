@@ -1,5 +1,4 @@
 ## Cobra数据流转流程
-![Cobra数据流转流程](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/TABLE_FLOW.jpg)
 
 Auth - API-KEY表
 ```
@@ -45,8 +44,11 @@ Projects - 项目信息表
 CREATE TABLE `projects` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `repository` varchar(512) NOT NULL,
+  `url` varchar(512) NOT NULL DEFAULT '',
   `name` varchar(50) NOT NULL,
+  `framework` varchar(32) NOT NULL DEFAULT '',
   `author` varchar(50) NOT NULL,
+  `pe` varchar(32) NOT NULL DEFAULT '',
   `remark` varchar(512) NOT NULL DEFAULT '',
   `last_scan` datetime NOT NULL,
   `created_at` datetime NOT NULL,
@@ -77,8 +79,10 @@ CREATE TABLE `rules` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `vul_id` tinyint(4) DEFAULT NULL,
   `language` tinyint(4) DEFAULT NULL,
-  `regex` varchar(512) NOT NULL,
-  `regex_confirm` varchar(512) NOT NULL,
+  `regex_location` varchar(512) NOT NULL DEFAULT '',
+  `regex_repair` varchar(512) NOT NULL DEFAULT '',
+  `block_repairs` tinyint(2) NOT NULL,
+  `block_repair` tinyint(2) NOT NULL,
   `description` varchar(256) NOT NULL,
   `repair` varchar(512) NOT NULL,
   `status` tinyint(2) NOT NULL,
