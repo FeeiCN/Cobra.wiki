@@ -38,9 +38,9 @@ brew install homebrew/dupes/grep
 brew install findutils
 ```
 
-## 安装Python依赖
+## 安装Cobra的Python依赖
 ```
-# Python目录下
+# Cobra根目录下
 [sudo] pip install -r requirements.txt
 ```
 
@@ -60,7 +60,12 @@ python cobra.py install
 python cobra.py start
 ```
 
-## 常见安全问题
+## 日志信息
+```bash
+tail -f logs/cobra.log
+```
+
+## 常见错误问题
 - https://github.com/wufeifei/cobra/wiki/Error
 
 ## 下一步
