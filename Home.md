@@ -137,8 +137,8 @@
 ### 扫描方式
 
 提供自助操作界面供扫描，同时也提供标准全功能[API](https://github.com/wufeifei/cobra/wiki/API)接口供第三方系统调用（比如发布系统）
-![Cobra Framework](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/FRAMEWORK.png)
-![Cobra Manual](https://raw.githubusercontent.com/wufeifei/cobra/master/doc/MANUAL.png)
+![Cobra Framework](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/FRAMEWORK.png)
+![Cobra Manual](https://raw.githubusercontent.com/wufeifei/cobra/master/docs/MANUAL.png)
 
 ### 漏洞类型
 
