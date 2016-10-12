@@ -1,5 +1,15 @@
+### 定位
+Cobra是一款定位于白盒静态代码安全分析的工具，目的是为了找出源代码中存在的**有影响**安全隐患或者漏洞。
 
-眼镜蛇(Cobra)是一款定位于静态代码安全分析的工具，目的是为了找出源代码中存在的安全隐患或者漏洞。
+如果从漏洞影响的角度讲，可以大致分为：
+
+|类型|影响等级|影响描述|典型例子|典型软件|
+|---|---|---|---|---|
+|黑盒|100|可直接利用|SQL Injection、XXE、SSRF等|[SQLMap](http://sqlmap.org/)|
+|白盒1|80|可能能直接利用或可间接利用或暂时不能利用|某个存在SSRF的函数，但发现时不一定被调用了|[RIPS](https://github.com/ripsscanner/rips)|
+|白盒2|20|不能直接利用，但不符合规范|使用了被启用的函数|[SonarQube](https://sonarqube.com/)|
+
+而Cobra的定位就是覆盖白盒1和白盒2两个等级，并
 
 ### 为什么我们需要一款代码审计系统？
 
@@ -11,18 +21,17 @@
 
 目前业内已经有很多款代码审计工具了
 
-| 名称                                       | 是否开源 |
-| ---------------------------------------- | ---- |
-| w3af                                     | 是    |
-| Android Scan                             | 是    |
-| CMS Scan                                 | 是    |
-| GrepBugs                                 | 是    |
-| [Pixy](https://github.com/oliverklee/pixy) | 是    |
-| RIPS                                     | 是    |
-| SWAAT                                    | 否    |
-| CodeSecure Verifier                      | 否    |
-| PHP-SAT                                  | 是    |
-| Yasca                                    | 是    |
+| 名称                                       | 是否开源 |缺点|
+| ---------------------------------------- | ---- |---|
+| [droopescan](https://github.com/droope/droopescan)  | 是    |仅覆盖CMS框架|
+| [GrepBugs](https://grepbugs.com/) | 是    |简单的正则匹配，误报较高|
+| [Pixy](https://github.com/oliverklee/pixy) | 是    |未商用，不成熟|
+| [RIPS](http://rips-scanner.sourceforge.net/) | 是    |仅覆盖PHP|
+| [SWAAT](https://www.owasp.org/index.php/Category:OWASP_SWAAT_Project) |是|.NET写的、无法快速扩展新型漏洞|
+| [CodeSecure Verifier](www.armorize.com) | 否    |非开源|
+| [PHP-SAT](http://www.program-transformation.org/PHP/PhpSat) | 是    |仅覆盖PHP、长期不维护、无法快速扩展新型漏洞|
+| [Yasca](http://scovetta.github.io/yasca/) | 是    |偏向于代码安全规范的扫描、无法快速扩展新型漏洞|
+|[SonarQube](https://sonarqube.com/)|是|偏向于代码安全规范的扫描、规则使用Java代码开发、无法快速扩展新型漏洞|
 
 这些项目专注的点都不一样，极少数商用的是定位于企业内代码审计的，但都是闭源的。
 还没有一款开源的，并且定位于企业级使用的。
