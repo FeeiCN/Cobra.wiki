@@ -1,3 +1,12 @@
+## python cobra.py start
+
+* 提示: Digest::MD5 not installed; will skip file uniqueness checks.
+* 解决:
+```
+perl -MCPAN -e "shell"
+> install Digest::MD5
+```
+
 ## MySQL
 
 |Code|Reason|
