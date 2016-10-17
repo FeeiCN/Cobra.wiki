@@ -1,6 +1,7 @@
 * [背景介绍](https://github.com/wufeifei/cobra/wiki/Home)
 * [配置文件](https://github.com/wufeifei/cobra/wiki/Config)
 * [安装流程](https://github.com/wufeifei/cobra/wiki/Installation)
+* [常见错误](https://github.com/wufeifei/cobra/wiki/Error)
 * Cobra用法
  - [界面扫描](https://github.com/wufeifei/cobra/wiki/Usage) 
  - [API接口](https://github.com/wufeifei/cobra/wiki/API)
